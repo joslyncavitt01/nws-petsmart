@@ -176,14 +176,13 @@
         
     
             var tile_layer_d35d4400784245b9b43fffcae3fc7624 = L.tileLayer(
-                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
   "maxZoom": 20,
-  "maxNativeZoom": 20,
+  "maxNativeZoom": 16,
   "noWrap": false,
-  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
-  "subdomains": "abcd",
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, HERE, Garmin, \u0026copy; OpenStreetMap contributors",
   "detectRetina": false,
   "tms": false,
   "opacity": 1,
@@ -193,6 +192,7 @@
         
     
             tile_layer_d35d4400784245b9b43fffcae3fc7624.addTo(map_992fb5e31f4a0d5e8792f7e3eba1f736);
+            L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {"maxZoom": 20, "maxNativeZoom": 16}).addTo(map_992fb5e31f4a0d5e8792f7e3eba1f736);
         
     
             map_992fb5e31f4a0d5e8792f7e3eba1f736.fitBounds(
